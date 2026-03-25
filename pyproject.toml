@@ -1,0 +1,73 @@
+[project]
+name = "opticloud"
+version = "1.0.0"
+description = "GCP Auditing & Optimization CLI — resource utilization insights, billing trends, security findings, and cost optimization recommendations."
+requires-python = ">=3.11"
+authors = [{ name = "OptiCloud" }]
+license = { text = "MIT" }
+readme = "README.md"
+keywords = ["gcp", "google-cloud", "cloud-optimization", "cost-savings", "audit", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "google-auth>=2.28.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-api-python-client>=2.120.0",
+    "google-cloud-asset>=3.24.0",
+    "google-cloud-monitoring>=2.21.0",
+    "google-cloud-resource-manager>=1.12.3",
+    "google-cloud-billing>=1.13.2",
+    "google-cloud-bigquery>=3.18.0",
+    "google-cloud-storage>=2.16.0",
+    "google-cloud-compute>=1.18.1",
+    "google-cloud-run>=0.10.6",
+    "google-cloud-spanner>=3.42.0",
+    "google-cloud-firestore>=2.16.0",
+    "google-cloud-bigtable>=2.24.0",
+    "google-cloud-redis>=2.16.2",
+    "google-cloud-dns>=0.35.0",
+    "google-cloud-tasks>=2.16.3",
+    "google-cloud-scheduler>=2.13.3",
+    "google-pubsub>=2.21.1",
+    "google-cloud-kms>=2.21.3",
+    "google-cloud-secret-manager>=2.20.0",
+    "google-cloud-build>=3.24.2",
+    "google-cloud-artifact-registry>=1.11.3",
+    "reportlab>=4.1.0",
+    "openpyxl>=3.1.2",
+    "pandas>=2.2.1",
+    "numpy>=1.26.4",
+    "click>=8.1.7",
+    "rich>=13.7.1",
+    "pydantic>=2.6.4",
+    "python-dotenv>=1.0.1",
+    "tenacity>=8.2.3",
+    "python-dateutil>=2.9.0",
+]
+
+[project.scripts]
+opticloud = "opticloud:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "core*", "discovery*", "collectors*", "analyzers*", "engine*", "security*", "reporting*", "utils*"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+select = ["E", "F", "I", "N", "W", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+ignore_missing_imports = true

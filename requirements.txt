@@ -1,0 +1,46 @@
+# ─── Google Cloud Auth & Core ─────────────────────────────────────────────────
+google-auth>=2.28.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.120.0
+
+# ─── GCP Cloud Client Libraries ───────────────────────────────────────────────
+google-cloud-asset>=3.24.0
+google-cloud-monitoring>=2.21.0
+google-cloud-resource-manager>=1.12.3
+google-cloud-billing>=1.13.2
+google-cloud-bigquery>=3.18.0
+google-cloud-storage>=2.16.0
+google-cloud-compute>=1.18.1
+google-cloud-run>=0.10.6
+google-cloud-spanner>=3.42.0
+google-cloud-firestore>=2.16.0
+google-cloud-bigtable>=2.24.0
+google-cloud-redis>=2.16.2
+google-cloud-dns>=0.35.0
+google-cloud-tasks>=2.16.3
+google-cloud-scheduler>=2.13.3
+google-cloud-pubsub>=2.21.1
+google-cloud-kms>=2.21.3
+google-cloud-secret-manager>=2.20.0
+google-cloud-build>=3.24.2
+google-cloud-artifact-registry>=1.11.3
+
+# ─── Reporting ────────────────────────────────────────────────────────────────
+reportlab>=4.1.0
+openpyxl>=3.1.2
+
+# ─── Data Processing ──────────────────────────────────────────────────────────
+pandas>=2.2.1
+numpy>=1.26.4
+
+# ─── CLI & UX ─────────────────────────────────────────────────────────────────
+click>=8.1.7
+rich>=13.7.1
+
+# ─── Configuration ────────────────────────────────────────────────────────────
+pydantic>=2.6.4
+python-dotenv>=1.0.1
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+tenacity>=8.2.3
+python-dateutil>=2.9.0
